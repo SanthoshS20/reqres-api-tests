@@ -15,9 +15,11 @@ downloads/
 eggs/
 .eggs/
 lib/
+virtual/
 lib64/
 parts/
 sdist/
+.env
 var/
 wheels/
 share/python-wheels/
